@@ -70,4 +70,3 @@ This tool is for research and educational purposes only. Nothing in this project
 ## 📜 License
 
 MIT — free to use, modify, and distribute.
-```
