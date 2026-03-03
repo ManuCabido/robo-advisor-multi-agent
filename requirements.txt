@@ -1,0 +1,5 @@
+crewai
+python-dotenv
+langchain-anthropic
+anthropic
+markdown
