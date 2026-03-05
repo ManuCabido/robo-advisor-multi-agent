@@ -1,9 +1,12 @@
 
 from __future__ import annotations
+
+import os
 from datetime import date
+
 from markdown import markdown
 from crewai.tools import BaseTool
-
+from crewai_tools import TavilySearchTool
 
 class RenderMemoToHtmlTool(BaseTool):
     name: str = "render_memo_to_html"
@@ -92,3 +95,7 @@ class RenderMemoToHtmlTool(BaseTool):
 
 
 RenderMemoToHtmlTool = RenderMemoToHtmlTool
+
+
+# Tavily web search tool, reads TAVILY_API_KEY from environment automatically
+search_tool = TavilySearchTool()

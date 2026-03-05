@@ -1,5 +1,6 @@
 import os
 import sys
+import webbrowser
 from typing import Tuple
 
 from dotenv import load_dotenv
@@ -86,6 +87,11 @@ def main() -> int:
     print(final_result)
 
     print("\n✅ HTML generated: investment_memo.html — Open in browser and use Ctrl+P to export as PDF")
+
+    # Abrir automáticamente en el navegador
+    html_path = os.path.abspath("investment_memo.html")
+    if os.path.exists(html_path):
+        webbrowser.open(f"file:///{html_path}")
 
     return 0
 
